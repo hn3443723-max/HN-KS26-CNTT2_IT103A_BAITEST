@@ -1,0 +1,28 @@
+Họ tên:Nguyễn Đức Hiếu
+Mã sinh viên:B26DTCN080
+Lớp:CNTT2
+Mã đề A
+
+Câu 1
+- Trang mất màu là do không hiện đúng đường dẫn link.
+- Câu lệnh sửa:<link rel="stylesheet" href="css/style.css">
+- Nếu chỉ sửa màu trong Elements rồi tải lại, màu không còn.
+- Muốn lưu lâu dài, em sửa trong file css.
+Câu 2
+- Đường dẫn sau sửa:
+<form action="/tim" method="get">
+ <label for="tu">Từ khóa</label>
+ <input id="tu" value="anh pho">
+ <input type="radio" name="buoi" value="sang" checked>
+ <input type="checkbox" name="tang" value="1">
+ <button>Tìm</button>
+</form>
+
+- ô đánh dấu không có trong dữ liệu vì:for không trùng với id nên ô đánh dấu sẽ không có dữ liệu.
+Câu 3
+- Chữ A có màu teal vì chữ A có class= note nên nó lấy .{note} với độ ưu tiên cao hơn p.
+- chữ B có màu purple vì nó không có định dạng màu ưu tiên nên nó màu trong bộ chọn p.
+- Một quy tắc CSS ở cuối tệp để chỉ chữ A đổi sang màu navy:
+p.note {
+    color: navy;
+}
